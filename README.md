@@ -1,7 +1,16 @@
 
 # Serverless Email Scheduler - POL V2
 
-A lightweight serverless system for scheduling email notifications, webhooks, and proof‑of‑life alerts using Cloudflare Workers.
+
+### A lightweight serverless system for scheduling email notifications, webhooks, and proof‑of‑life alerts using Cloudflare Workers.
+
+<p align="center">
+  <img src=".branding/tabarc-icon.svg" width="180" alt="TABARC-Code Icon">
+</p>
+
+<p align="center">
+  <img src=".branding/tabarc-icon.svg" width="180" alt="TABARC-Code Icon">
+</p>
 
 The idea is simple:
 
